@@ -5,7 +5,7 @@ public class Main {
         int result = addNums(3, 5, 6);
         IO.println(String.valueOf(result));
 
-        int subtraction = subtractNums(15, 7);
+        int subtraction = subtractNums(15, 7, 3);
         IO.println(String.valueOf(subtraction));
 
     }
@@ -15,8 +15,8 @@ public class Main {
         return a + b + c;
     }
 
-    // Subtraction function that subtracts 2 numbers and returns the result as integer.
-    static int subtractNums(int a, int b) {
-        return a - b;
+    // Subtraction function that subtracts the second and third numbers from the first and returns the result as integer.
+    static int subtractNums(int a, int b,  int c) {
+        return a - b - c;
     }
 }
